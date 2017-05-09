@@ -2,6 +2,11 @@ The calculation of the [Singular Value Decomposition](https://en.wikipedia.org/w
 
 Many times, the applications requiring the SVD calculation deal with large matrices and/or request the SVD computation in an iterative process. Fortunately, the SVD can be quickly computed in CUDA using the routines provided in the ```cuSOLVER``` library. Below, we provide few representative examples relevant in common situations.
 
+Before proceeding further, two points to remember:
+
+* ```gesvd``` routines assume ```Nrows >= Ncols```. Of course, the case ```Nrows < Ncols``` can be dealt with by matrix transposition, for example by ```cublas<t>geam()```;
+* column major ordering is assumed.
+
 # 1. SVD of a real matrix
 
 
