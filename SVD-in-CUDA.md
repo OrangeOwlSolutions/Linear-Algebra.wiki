@@ -7,4 +7,4 @@ Before proceeding further, two points to remember:
 * ```gesvd``` routines assume ```Nrows >= Ncols```. Of course, the case ```Nrows < Ncols``` can be dealt with by matrix transposition, for example by ```cublas<t>geam()```;
 * column major ordering is assumed.
 
-# 1. SVD of a real matrix
+1. [SVD of a real matrix](https://github.com/OrangeOwlSolutions/Linear-Algebra/wiki/SVD-of-a-real-matrix).
