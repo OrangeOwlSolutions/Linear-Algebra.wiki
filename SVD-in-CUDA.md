@@ -8,5 +8,15 @@ Before proceeding further, two points to remember:
 * column major ordering is assumed.
 
 # 1. SVD of a real matrix
+The full example is contained in the [SVD.cu](https://github.com/OrangeOwlSolutions/Linear-Algebra/blob/master/SVD/SVD.cu) file. 
 
+The first step towards SVD calculation in CUDA is to initialize the ```cuSOLVER```, as is required for any other routine of the ```cuSOLVER``` library:
+
+	cusolverDnHandle_t solver_handle;
+	cusolverDnCreate(&solver_handle);
+
+The second step is to allocate the buffer space required by the SVD calculation routine:
+
+	cusolveSafeCall(cusolverDnDgesvd_bufferSize(solver_handle, Nrows, Ncols, &work_size));
+	double *work;	gpuErrchk(cudaMalloc(&work, work_size * sizeof(double)));
 
