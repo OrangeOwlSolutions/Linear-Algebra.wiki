@@ -20,3 +20,10 @@ The second step is to allocate the buffer space required by the SVD calculation 
 	cusolveSafeCall(cusolverDnDgesvd_bufferSize(solver_handle, Nrows, Ncols, &work_size));
 	double *work;	gpuErrchk(cudaMalloc(&work, work_size * sizeof(double)));
 
+The buffer space dimension is calculated by ```cusolverDnDgesvd_bufferSize```.
+
+The third step is the final SVD calculation:
+
+	cusolveSafeCall(cusolverDnDgesvd(solver_handle, 'A', 'A', Nrows, Ncols, d_A, Nrows, d_S, d_U, Nrows, d_V, Ncols, work, work_size, NULL, devInfo));
+	int devInfo_h = 0;	gpuErrchk(cudaMemcpy(&devInfo_h, devInfo, sizeof(int), cudaMemcpyDeviceToHost));
+	if (devInfo_h != 0) std::cout << "Unsuccessful SVD execution\n\n";
