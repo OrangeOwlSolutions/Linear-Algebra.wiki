@@ -1,3 +1,3 @@
 The calculation of the [Singular Value Decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition) (SVD) of a matrix is at the basis of many computations and approaches in applied science. One example is the [regularized solution of linear systems of equations](http://web.eecs.umich.edu/~aey/recent/regular.pdf). Another is [Principal Component Analysis](https://en.wikipedia.org/wiki/Principal_component_analysis). 
 
-Many times, the applications requiring the SVD calculation deal with large matrices and/or request the SVD computation in an iterative process.
+Many times, the applications requiring the SVD calculation deal with large matrices and/or request the SVD computation in an iterative process. Fortunately, the SVD can be quickly computed in CUDA using the routines provided in the cuSOLVER library.
