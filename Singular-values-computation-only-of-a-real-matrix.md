@@ -12,3 +12,5 @@ The singular values calculation only is faster than the full SVD calculation. On
 
     Singular values only: 559 ms
     Full SVD: 2239 ms
+
+Of course, calculating the singular values only is significantly faster.
