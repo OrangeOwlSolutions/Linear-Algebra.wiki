@@ -8,3 +8,4 @@ Before proceeding further, two points to remember:
 * column major ordering is assumed.
 
 1. [SVD of a real matrix](https://github.com/OrangeOwlSolutions/Linear-Algebra/wiki/SVD-of-a-real-matrix).
+2. [Singular values computation only of a real matrix](https://github.com/OrangeOwlSolutions/Linear-Algebra/wiki/Singular-values-computation-only-of-a-real-matrix).
