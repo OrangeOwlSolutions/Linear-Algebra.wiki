@@ -1,4 +1,4 @@
- The full example is contained in the [SVD.cu](https://github.com/OrangeOwlSolutions/Linear-Algebra/blob/master/SVD/SVD.cu) file. 
+The full example is contained in the [SVD.cu](https://github.com/OrangeOwlSolutions/Linear-Algebra/blob/master/SVD/SVD.cu) file. 
 
 The first step towards SVD calculation in CUDA is to initialize the ```cuSOLVER```, as is required for any other routine of the ```cuSOLVER``` library:
 
