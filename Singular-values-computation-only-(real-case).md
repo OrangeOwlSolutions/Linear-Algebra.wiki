@@ -1,4 +1,4 @@
-As remarked by lebedov, as of CUDA 8.0, it is now possible to calculate the singular values only by `cusolverDnSgesvd`. I report below a slightly modified version of your code with two calls to `cusolverDnSgesvd`, one performing the singular values calculation only 
+As of CUDA 8.0, it is now possible to calculate the singular values only by `cusolverDnSgesvd`. I report below a slightly modified version of your code with two calls to `cusolverDnSgesvd`, one performing the singular values calculation only 
 
     cusolverDnSgesvd(solver_handle, 'N', 'N', M, N, d_A, M, d_S, NULL, M, NULL, N, work, work_size, NULL, devInfo)
 
