@@ -1,4 +1,4 @@
-# SVD in CUDA
+# SVD 
 
 [SVD in CUDA](https://github.com/OrangeOwlSolutions/Linear-Algebra/wiki/SVD-in-CUDA)
 
