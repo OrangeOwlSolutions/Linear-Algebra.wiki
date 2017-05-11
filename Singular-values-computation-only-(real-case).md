@@ -1,4 +1,4 @@
-As of CUDA ```8.0```, it is now possible to calculate the singular values only by `cusolverDnSgesvd`. At [SVD_singular_values_only.cu](https://github.com/OrangeOwlSolutions/Linear-Algebra/edit/master/SVD/SVD_singular_values_only.cu), we report a sample code with two calls to `cusolverDnSgesvd`, one performing the singular values calculation only 
+Besides the full SVD of a matrix, see [SVD of a real matrix](https://github.com/OrangeOwlSolutions/Linear-Algebra/wiki/SVD-of-a-real-matrix), by `cusolverDnSgesvd`, it is possible also to calculate only the singular values of a matrix. At [SVD_singular_values_only.cu](https://github.com/OrangeOwlSolutions/Linear-Algebra/edit/master/SVD/SVD_singular_values_only.cu), we report a sample code with two calls to `cusolverDnSgesvd`, one performing the singular values calculation only 
 
     cusolverDnSgesvd(solver_handle, 'N', 'N', M, N, d_A, M, d_S, NULL, M, NULL, N, work, work_size, NULL, devInfo)
 
